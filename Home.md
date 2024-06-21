@@ -1,7 +1,7 @@
 # Sistemas Distribuídos
 ![](https://oimparcial.com.br/app/uploads/2017/08/ifms.jpg)
 
-**Disciplina: Redes de Computadores II**
+**Disciplina: Sistemas Distribuídos**
 
 **Professor: Paulo Henrique Sousa Barbosa**
 
