@@ -3,15 +3,26 @@
 
 ***
 #### Instalação e Configurações Iniciais
-
+***
 Use o comando "sudo apt-get install nfs-kernel-server" para instalar o servidor.
-
+***
+![01](https://github.com/JRMadara/NFS/assets/113131981/399a4929-cab0-45a2-8c96-1cb3203c610c)
+***
+![02](https://github.com/JRMadara/NFS/assets/113131981/a2389a04-c897-4de0-8997-8d3d58653808)
+***
 Crie a pasta que será compartilhada com o comando "mkdir /intranet".
-
-Abra o arquivo exports com o comando "nano /etc/exports".
-
-Adicione a pasta criada no final do arquivo e dê as permissões de leitura e escrita a atualização automática com o comando "/intranet *(rw,sync,no_subtree_check,no_root_squash)".
-
+***
+![03](https://github.com/JRMadara/NFS/assets/113131981/ab631f01-a4f8-41f5-9b31-31d936f09c36)
+***
+Abra o arquivo 'exports' com o comando "nano /etc/exports".
+***
+![04](https://github.com/JRMadara/NFS/assets/113131981/fa20b36f-0afd-44d0-a4ab-bef9fa4338df)
+***
+![05](https://github.com/JRMadara/NFS/assets/113131981/d84d9f7d-5588-4a9a-bb54-9677c46bd53a)
+***
+Adicione a pasta criada no final do arquivo e dê as permissões de leitura e escrita a atualização automática com a instrução "/intranet *(rw,sync,no_subtree_check,no_root_squash)".
+***
+![06](https://github.com/JRMadara/NFS/assets/113131981/8559021e-f995-4b7a-ae01-73775ea9738f)
 ***
 #### Configuração das Permissões
 
