@@ -50,10 +50,15 @@ Vamos acessar o arquivo 'hosts.allow' com o comando "nano /etc/hosts.allow".
 Seguindo, vamos liberar o acesso a hosts específicos adicionando as seguintes linhas de acordo com a rede em questão:
 
 portmap: 10.0.0.0/24
+
 lockd: 10.0.0.0/24
+
 rquotad 10.0.0.0/24
+
 mountd: 10.0.0.0/24
+
 statd: 10.0.0.0/24
+
 ***
 ![12](https://github.com/JRMadara/NFS/assets/113131981/6768dae2-d810-49ca-982f-1dbec7d8f5e6)
 ***
