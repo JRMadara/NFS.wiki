@@ -76,13 +76,26 @@ Agora vamos reiniciar o serviço NFS com o comando "sudo /etc/init.d/nfs-kernel-
 #### Instalação e Configurações
 
 Instale o cliente com o comando "sudo apt-get install nfs-common".
-
+***
+![15](https://github.com/JRMadara/NFS/assets/113131981/e48b7f8d-9940-4be2-920f-a28e5d366a17)
+***
+![16](https://github.com/JRMadara/NFS/assets/113131981/bcb254f9-dfdf-43b2-8b12-809d96ead450)
+***
 Crie a pasta para o acesso usando o comando "sudo mkdir /media/intranet"
-
+***
+![17](https://github.com/JRMadara/NFS/assets/113131981/f300079d-c160-4014-9813-07f807f1bdd1)
+***
 Abrar arquivo "fstab" com o comando "nano /etc/fstab".
-
+***
+![18](https://github.com/JRMadara/NFS/assets/113131981/360f9c90-1772-41d4-bb55-9ba2057b2386)
+***
+![19](https://github.com/JRMadara/NFS/assets/113131981/6216a5ba-a5a2-4e61-ae72-efbbedb3c68e)
+***
 Adicione o link do servidor utilizando o comando "_ip_servidor_:/intranet /media/intranet nfs rw 0 0".
-
-
+***
+![20](https://github.com/JRMadara/NFS/assets/113131981/3202519d-50c0-4d46-afa0-099abbe3156f)
+***
 Montar o diretório com o comando "sudo mount _ip_servidor_:/intranet /media/intranet".
+***
+![21](https://github.com/JRMadara/NFS/assets/113131981/63267191-be57-47d9-ad87-a3028a4d7f7c)
 
