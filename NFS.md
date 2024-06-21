@@ -34,9 +34,19 @@ mountd: ALL
 rquotad: ALL
 
 dessa forma, vamos negar tudo para depois liberar.
-
-Vamos liberar o acesso a hosts específicos com o comando "nano /etc/hosts.allow".
-
+***
+![07](https://github.com/JRMadara/NFS/assets/113131981/d41f1e33-0202-473c-815f-476da38843f1)
+***
+![08](https://github.com/JRMadara/NFS/assets/113131981/0f10dc57-7d5d-491c-9fb9-83313fd087d0)
+***
+![09](https://github.com/JRMadara/NFS/assets/113131981/5ac4d38d-8770-42c0-abaf-bf23eac208d7)
+***
+Vamos acessar o arquivo 'hosts.allow' com o comando "nano /etc/hosts.allow".
+***
+![10](https://github.com/JRMadara/NFS/assets/113131981/bf3659e7-747a-414b-a07d-7a689b2ad703)
+***
+![11](https://github.com/JRMadara/NFS/assets/113131981/87fee805-5918-46e4-a245-1b1af5ad596b)
+***
 Seguindo, vamos liberar o acesso a hosts específicos adicionando as seguintes linhas de acordo com a rede em questão:
 
 portmap: 10.0.0.0/24
@@ -44,9 +54,15 @@ lockd: 10.0.0.0/24
 rquotad 10.0.0.0/24
 mountd: 10.0.0.0/24
 statd: 10.0.0.0/24
-
+***
+![12](https://github.com/JRMadara/NFS/assets/113131981/6768dae2-d810-49ca-982f-1dbec7d8f5e6)
+***
 Agora vamos reiniciar o serviço NFS com o comando "sudo /etc/init.d/nfs-kernel-server restart".
-
+***
+![13](https://github.com/JRMadara/NFS/assets/113131981/45299d02-b3b8-456e-8f87-a518b64d8fe9)
+***
+![14](https://github.com/JRMadara/NFS/assets/113131981/51dc21e7-fc89-402e-ad81-003719c8c9a6)
+***
 
 ***
 ### Cliente
