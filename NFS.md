@@ -22,7 +22,7 @@ Abra o arquivo 'exports' com o comando "nano /etc/exports".
 ***
 Adicione a pasta criada no final do arquivo e dê as permissões de leitura e escrita a atualização automática com a instrução "/intranet *(rw,sync,no_subtree_check,no_root_squash)".
 ***
-![06](https://github.com/JRMadara/NFS/assets/113131981/8559021e-f995-4b7a-ae01-73775ea9738f)
+![06](https://github.com/JRMadara/NFS/assets/113131981/c6e4a0b5-239b-40bb-9295-8f57a50de33a)
 ***
 #### Configuração das Permissões
 
