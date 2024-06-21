@@ -40,6 +40,9 @@ Agora vamos reiniciar o serviço NFS com o comando "sudo /etc/init.d/nfs-kernel-
 ***
 ### Cliente
 
+***
+#### Instalação e Configurações
+
 Instale o cliente com o comando "sudo apt-get install nfs-common".
 
 Crie a pasta para o acesso usando o comando "sudo mkdir /media/intranet"
